@@ -23,7 +23,7 @@ Display your Apple Music playback status on Discord, similar to Spotify's integr
 ### 2. Install and run
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/apple-music-discord.git
+git clone https://github.com/Ryosuke-On/apple-music-discord.git
 cd apple-music-discord
 python3 -m venv .venv
 source .venv/bin/activate
